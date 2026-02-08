@@ -1,0 +1,101 @@
+div{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+p{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.parent{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: end;
+}
+.child{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.mmm{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: start;
+}
+.ttt{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.jjj{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    align-items: center;
+}
+.aaa{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.sss{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    justify-content: space-between;
+}
+.lll{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.rrr{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    justify-content: space-around;
+}
+.hhh{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
+.uuu{
+    background-color: red;
+    height: 95vh;
+    width: 100%;
+    overflow: hidden;
+    justify-content: space-evenly;
+}
+.qqq{
+    background-color: black;
+    height: 20vh;
+    width: 10%;
+    display: inline-block;
+  margin: 10px;
+}
